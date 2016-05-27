@@ -7,7 +7,7 @@ Lists all students in database.
 *Input*:  
 No input parameters required.  
 *Output*:  
-_Sucess_  
+* _Sucess_  
 Response with HTTP status `200` with JSON array of students as body. Example:  
 ```
 [  
@@ -20,5 +20,5 @@ Response with HTTP status `200` with JSON array of students as body. Example:
    }
 ]
 ```
-_Fail_  
+* _Fail_  
 Response with HTTP status `500` as an internal server error.  
