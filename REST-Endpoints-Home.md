@@ -3,9 +3,9 @@ Welcome to the beatflux wiki!
 ## StudentRS
 ### `\student\list`
 *Description*:  
-Lists all students in database.
+Lists all students in database.  
 *Input*:  
-No input parameters required
+No input parameters required.  
 *Output*: 
 _Sucess_  
 Response with HTTP status `200` with JSON array of students as body. Example:  
