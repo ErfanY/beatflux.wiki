@@ -1,0 +1,22 @@
+Welcome to the beatflux wiki!
+# REST Endpoints Specification
+## StudentRS
+### `\student\list`
+*Description*: Lists all students in database.
+*Input*: No input parameters required
+*Output*: 
+_Sucess_
+Response with HTTP status `200` with JSON array of students as body. Example:
+```
+[  
+   {  
+      "id":1,
+      "registertimestamp":1464015954000,
+      "lastName":"farhat",
+      "PN":"8107304647",
+      "firstName":"nasrin"
+   }
+]
+```
+_Fail_
+Response with HTTP status `500` as an internal server error.
