@@ -6,7 +6,7 @@ Welcome to the beatflux wiki!
 Lists all students in database.  
 *Input*:  
 No input parameters required.  
-*Output*: 
+*Output*:  
 _Sucess_  
 Response with HTTP status `200` with JSON array of students as body. Example:  
 ```
