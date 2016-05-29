@@ -55,4 +55,28 @@ Student object.
 Response with HTTP status `200`.  
 
 * _Fail_  
+Response with HTTP status `500` as an internal server error. 
+
+### `\student\delete`
+*Description*:  
+Delete a student from DB.  
+*Input*:  
+An student ID.  
+*Output*:  
+* _Sucess_  
+Response with HTTP status `200`.  
+
+* _Fail_  
+Response with HTTP status `500` as an internal server error. 
+
+### `\student\update`
+*Description*:  
+Update an existing student in DB.  
+*Input*:  
+Student object with specific id.  
+*Output*:  
+* _Sucess_  
+Response with HTTP status `200`.  
+
+* _Fail_  
 Response with HTTP status `500` as an internal server error.  
