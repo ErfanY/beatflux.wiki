@@ -44,3 +44,15 @@ Response with HTTP status `200` with JSON of a student as body. Example:
 
 * _Fail_  
 Response with HTTP status `500` as an internal server error.  
+
+### `\student\add`
+*Description*:  
+Add student to DB.  
+*Input*:  
+Student object.  
+*Output*:  
+* _Sucess_  
+Response with HTTP status `200`.  
+
+* _Fail_  
+Response with HTTP status `500` as an internal server error.  
