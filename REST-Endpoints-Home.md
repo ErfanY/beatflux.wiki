@@ -41,7 +41,7 @@ Response with HTTP status `200` with JSON of a student as body. Example:
       "firstName":"nasrin"
    }
 ]
-
+```
 * _Fail_  
 Response with HTTP status `500` as an internal server error.  
 
